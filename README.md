@@ -37,23 +37,8 @@
 
 ---
 
-## GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=devanshu2509&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=devanshu2509&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
-</p>
+## Contribution Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=devanshu2509&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-## Trophies
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=devanshu2509&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophies" />
-  </a>
 </p>
