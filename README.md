@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Building+scalable+web+applications;Architecting+efficient+backends;React+%7C+Node.js+%7C+Laravel+%7C+Python;Exploring+fintech+and+cloud+technologies" alt="Typing Banner" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Software+Developer;Full+Stack+Engineer;Building+Scalable+System+Architectures;React+%7C+Node.js+%7C+Python+%7C+AWS" alt="Typing Banner" />
 </p>
 
 ---
@@ -18,10 +18,10 @@
 
 ## About Me
 
-- Focused on building robust, scalable web applications and APIs
-- Deep interest in full-stack architecture, fintech platforms, and modern cloud deployment
-- Passionate about exploring complex systems, from algorithmic trading logic to 3D web animations
-- Always open to discussing new tech stacks, system design, and open-source collaborations
+- Software Developer experienced in end-to-end full-stack development, from real-time WebSocket platforms to scalable backend business logic
+- Strong background in system design, API architecture, and building modular engines
+- Proficient in managing cloud infrastructure, CI/CD pipelines, and production deployments
+- Always open to discussing performance optimization, engineering challenges, and open-source collaborations
 
 <br/><br/>
 
@@ -31,7 +31,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,python,php,react,vue,nodejs,express,laravel,mongodb,mysql,aws,html,css,bootstrap,tailwind" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=js,ts,python,php,mysql,postgres,react,nextjs,nodejs,express,flask,git,docker,aws,redis" alt="Tech Stack" />
   </a>
 </p>
 
@@ -40,12 +40,12 @@
 ## GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=devanshu2509&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=devanshu2509&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=devanshu2509&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=devanshu2509&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=devanshu2509&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=devanshu2509&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
@@ -54,6 +54,6 @@
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=devanshu2509&theme=tokyonight&no-frame=true&row=1&column=6&bg_color=0D1117" alt="Trophies" />
+    <img src="https://github-profile-trophy.vercel.app/?username=devanshu2509&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophies" />
   </a>
 </p>
